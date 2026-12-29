@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-29",
+ "asof": "2026-12-30",
  "items": [
   {
    "title": "2026년 소상공인 투자연계 지원사업 립스 프로그램 참여 소상공인 모집 공고",
@@ -50,16 +50,16 @@
    "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025337"
   },
   {
-   "title": "스마트상점 기술보급사업 S/W형 가맹점 자격 확인",
-   "org": "소상공인시장진흥공단",
-   "deadline": "2027-01-08",
-   "url": "https://www.sbiz24.kr/#/pbanc/863"
-  },
-  {
    "title": "2027년 1차 한국도로공사 중소기업 기술개발 지원사업 공고",
    "org": "중소벤처24",
    "deadline": "2027-01-11",
    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128516"
+  },
+  {
+   "title": "2027년 CVC대중견중소기업협력(R&D) 2단계 사업 공고 ",
+   "org": "한국산업기술진흥원",
+   "deadline": "2027-01-11",
+   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=024957"
   }
  ]
 }
