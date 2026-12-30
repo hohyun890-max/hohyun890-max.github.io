@@ -1,42 +1,6 @@
 {
- "asof": "2026-12-30",
+ "asof": "2026-12-31",
  "items": [
-  {
-   "title": "2026년 소상공인 투자연계 지원사업 립스 프로그램 참여 소상공인 모집 공고",
-   "org": "소상공인시장진흥공단",
-   "deadline": "2026-12-31",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176940"
-  },
-  {
-   "title": "2026년 팁스(TIPS) 창업기업 지원계획 수정 공고",
-   "org": "중소벤처기업부",
-   "deadline": "2026-12-31",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176076"
-  },
-  {
-   "title": "2026년 소상공인 정책자금 융자계획 공고(수정)",
-   "org": "소상공인시장진흥공단",
-   "deadline": "2026-12-31",
-   "url": "https://www.sbiz24.kr/#/pbanc/679"
-  },
-  {
-   "title": "2026년 중소기업 연구인력지원사업(파견) 12월 공고",
-   "org": "한국산업기술진흥원",
-   "deadline": "2026-12-31",
-   "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do?ancmId=S02847&buclCd=S6041&dtlAncmSn=12&schdSe=MO5005&aplySn=1"
-  },
-  {
-   "title": "2026년 한국산업은행 온렌딩 대출 제도 안내",
-   "org": "KDB산업은행",
-   "deadline": "2026-12-31",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119239"
-  },
-  {
-   "title": "고용보험 미적용자 출산(유산·사산) 급여 지원 사업 공고",
-   "org": "소상공인시장진흥공단",
-   "deadline": "2026-12-31",
-   "url": "https://www.sbiz24.kr/#/pbanc/607"
-  },
   {
    "title": "2027년 대ㆍ중소기업 안전보건 상생협력사업 수정 공고",
    "org": "한국산업안전보건공단",
@@ -60,6 +24,42 @@
    "org": "한국산업기술진흥원",
    "deadline": "2027-01-11",
    "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=024957"
+  },
+  {
+   "title": "2027년 1차 국가신약개발사업 신규지원 대상과제 통합 공고",
+   "org": "국가신약개발사업단",
+   "deadline": "2027-01-14",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128404"
+  },
+  {
+   "title": "[대구] 동구 2027년 중소기업 청년근로자 기숙사 임차비 지원사업 참여기업 모집 공고",
+   "org": "대구광역시",
+   "deadline": "2027-01-04",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128453"
+  },
+  {
+   "title": "2026년 문화기술 활용 콘텐츠고도화ㆍ실증지원 사업(지정ㆍ고도화) 공고(아시아문화기술실증센터 운영기반구축)",
+   "org": "광주정보문화산업진흥원",
+   "deadline": "2027-01-04",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128482"
+  },
+  {
+   "title": "2027년 1차 농업과학기술 연구개발사업 신규과제 공고",
+   "org": "농촌진흥청",
+   "deadline": "2027-01-05",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128292"
+  },
+  {
+   "title": "2027년도 농촌진흥청 농업과학기술 연구개발사업 신규과제 1차공모",
+   "org": "농촌진흥청",
+   "deadline": "2027-01-05",
+   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025097"
+  },
+  {
+   "title": "2027년 대ㆍ중소기업 안전보건 상생협력사업(건설업) 공고",
+   "org": "한국산업안전보건공단",
+   "deadline": "2027-01-06",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128477"
   }
  ]
 }
